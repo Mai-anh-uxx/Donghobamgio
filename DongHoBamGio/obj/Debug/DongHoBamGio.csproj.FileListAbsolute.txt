@@ -1,0 +1,10 @@
+D:\code\DongHoBamGio\DongHoBamGio\bin\Debug\DongHoBamGio.exe.config
+D:\code\DongHoBamGio\DongHoBamGio\bin\Debug\DongHoBamGio.exe
+D:\code\DongHoBamGio\DongHoBamGio\bin\Debug\DongHoBamGio.pdb
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.csproj.AssemblyReference.cache
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.Form1.resources
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.Properties.Resources.resources
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.csproj.GenerateResource.cache
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.csproj.CoreCompileInputs.cache
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.exe
+D:\code\DongHoBamGio\DongHoBamGio\obj\Debug\DongHoBamGio.pdb

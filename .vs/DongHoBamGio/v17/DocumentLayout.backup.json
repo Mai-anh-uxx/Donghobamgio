@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\DongHoBamGio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64B88FDD-51E7-4383-A71B-0EB260B999FA}|DongHoBamGio\\DongHoBamGio.csproj|D:\\code\\DongHoBamGio\\donghobamgio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64B88FDD-51E7-4383-A71B-0EB260B999FA}|DongHoBamGio\\DongHoBamGio.csproj|solutionrelative:donghobamgio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64B88FDD-51E7-4383-A71B-0EB260B999FA}|DongHoBamGio\\DongHoBamGio.csproj|d:\\code\\donghobamgio\\donghobamgio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64B88FDD-51E7-4383-A71B-0EB260B999FA}|DongHoBamGio\\DongHoBamGio.csproj|solutionrelative:donghobamgio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\code\\DongHoBamGio\\DongHoBamGio\\Form1.cs",
+              "RelativeDocumentMoniker": "DongHoBamGio\\Form1.cs",
+              "ToolTip": "D:\\code\\DongHoBamGio\\DongHoBamGio\\Form1.cs*",
+              "RelativeToolTip": "DongHoBamGio\\Form1.cs*",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAjwIcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T07:49:43.108Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\code\\DongHoBamGio\\DongHoBamGio\\Form1.cs",
+              "RelativeDocumentMoniker": "DongHoBamGio\\Form1.cs",
+              "ToolTip": "D:\\code\\DongHoBamGio\\DongHoBamGio\\Form1.cs [Design]*",
+              "RelativeToolTip": "DongHoBamGio\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T07:48:26.024Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
